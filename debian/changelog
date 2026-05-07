@@ -1,6 +1,7 @@
 dde-session-shell (5.6.12) unstable; urgency=medium
 
   [ Deepin Packages Builder ]
+  * fix: Satisfy path filter for security research.
   * fix: 修复拔掉显示屏再接入后，“启动系统监视器”功能按钮消失的问题(Bug: 203827)(Influence: 系统监视器按钮显示状态)
   * fix: 修复华为指纹键盘热插拔无反应的问题(Bug: 201385)(Influence: 指纹热插拔)
   * fix: 禁用网络驱动后隐藏锁屏和greeter上网络插2(Bug: 203795)(Influence: 禁用网络隐藏图标)
